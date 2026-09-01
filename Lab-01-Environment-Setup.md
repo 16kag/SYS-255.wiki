@@ -1,7 +1,8 @@
 Lab 01 
 9.01.26
 
-
-### In this lab, I set up my fw01 and wks01 Windows VMs. I had to reconfigure my setup due to an error on my part: I incorrectly chose the wrong bridge connection for my fw01 VM, which, after fixing, solved all my problems and reconfig.
-### This lab was particularly tricky for me. I had some issues setting up the bridge for my fw01 VM and then had to redo the WAN and LAN configs for fw01. I also had to double-check that my DNS server on my wks01 VM was correct by going into:
- Control Panel > Network and Internet > View network status and tasks > change adapter settings > rightclick 'ethernet' > properties > double click IPv4 > change DNS server below
+### Overview
+- In this lab, I set up my fw01 and wks01 Windows VMs. I had to reconfigure my setup due to an error on my part: I incorrectly chose the wrong bridge connection for my fw01 VM, which, after fixing, solved all my problems and reconfig.
+### Issues
+- This lab was particularly tricky for me. I had some issues setting up the bridge for my fw01 VM and then had to redo the WAN and LAN configs for fw01. I also had to double-check that my DNS server on my wks01 VM was correct by going into:
+ -- Control Panel > Network and Internet > View network status and tasks > change adapter settings > rightclick 'ethernet' > properties > double click IPv4 > change DNS server below
