@@ -6,12 +6,12 @@ In this lab I learned to add privileged users in Linux, used the Nmtui applicati
 * ssh, sudo, groups
 * mkdir, pwd, cd, cat, ls, ls -a, ls -l, ls -la ~
 * history -c, history -w, man
-**new commands: **
+**new commands:**
 - 'touch': used to create empty files
 - 'grep': used to find certain strings in files.
 - 'wget': used to download files from web using a URL
 
 ### Issues/What did I learn?
 * could not install the 'tree' package even when using elevated privilages, worked on this lab off campus, will re attempt download again on campus.
-* ** update ** attempted to reinstall 'tree' package, installation was successful.
+* **update** attempted to reinstall 'tree' package, installation was successful.
 * Learned how to clear history, make new directories, navigate directories, look for hidden files, and ssh.
