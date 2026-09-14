@@ -13,4 +13,5 @@ In this lab I learned to add privileged users in Linux, used the Nmtui applicati
 
 ### Issues/What did I learn?
 * could not install the 'tree' package even when using elevated privilages, worked on this lab off campus, will re attempt download again on campus.
+* ** update ** attempted to reinstall 'tree' package, installation was successful.
 * Learned how to clear history, make new directories, navigate directories, look for hidden files, and ssh.
