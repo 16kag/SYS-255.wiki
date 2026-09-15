@@ -6,7 +6,7 @@ In this lab I learned to add privileged users in Linux, used the Nmtui applicati
 * ssh, sudo, groups
 * mkdir, pwd, cd, cat, ls, ls -a, ls -l, ls -la ~
 * history -c, history -w, man
-**new commands:**
+#### **new commands:**
 - 'touch': used to create empty files
 - 'grep': used to find certain strings in files.
 - 'wget': used to download files from web using a URL
