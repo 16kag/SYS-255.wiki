@@ -15,9 +15,12 @@ The main focus of this lab is to install and configure Linux DHCP services on my
 
 ### Step 3: Connect via PuTTY
 - open configurator: 
+
 <img width="1000" height="447" alt="image" src="https://github.com/user-attachments/assets/40308cce-2d73-40c1-8159-ef792b251a9a" />
+
 - enter desired connection into host name box > open
 - enter credentials:
+
 <img width="384" height="128" alt="image" src="https://github.com/user-attachments/assets/caeb9daf-a182-443e-9371-d416b4ea5a84" />
 
 ### Step 4: Install DHCP Services
