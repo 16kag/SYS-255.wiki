@@ -47,6 +47,7 @@ vi is a text editor like nano
 - Step 6 on startup error message reads: Job for dhcpd.service failed because the control process exited with error code
 - I beleived this to be due to the wrong DNS entered, but upon futher inspection, when I tried restarting dhcpd.service it failed due to error code?
 <img width="736" height="81" alt="image" src="https://github.com/user-attachments/assets/323299ff-13c7-4d0d-9d1b-4e55672e9b16" />
+
 - ISSUE FIXED: config file was configured incorrectly: 
 
 <img width="500" height="218" alt="image" src="https://github.com/user-attachments/assets/e48b5745-6601-4d4e-8991-71ce2808d14d" />
