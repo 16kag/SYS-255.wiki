@@ -41,6 +41,29 @@ vi is a text editor like nano
 
 ### Step 6: Starting DHCP Services
 - systemctl start dhcpd
+- now we must enable the service to start at boot
+- systemctl enable dhcpd
+
+<img width="881" height="44" alt="image" src="https://github.com/user-attachments/assets/07543f14-3d5c-4d6b-9b9b-d0216b0b22ff" />
+
+### Step 7: Configuring the Firewall to allow incoming DHCP requests
+- firewall-cmd --list-all
+- this command shows the default firewall that allows dhcpv6-client and ssh
+- next step is to log out of PuTTY (exit, exit)
+
+<img width="537" height="327" alt="image" src="https://github.com/user-attachments/assets/be4b41b1-772b-4beb-ad9f-3b6f2a6f6c70" />
+
+
+### Step 8: Windows 10 DHCP Client
+- now we are going to re configure wks01 to use dynamic addressing rather than static.
+- settings > Network & Internet > Status > Change adapter options > *right click* on Ethernet > Properties > IPv4
+- change both configs to auto
+
+<img width="473" height="620" alt="image" src="https://github.com/user-attachments/assets/130fb514-cafe-4079-8739-2467f8594490" />
+
+
+
+
 
 
 ## Issues
