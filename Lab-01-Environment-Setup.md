@@ -6,3 +6,9 @@ Lab 01
 ### Issues
 - This lab was particularly tricky for me. I had some issues setting up the bridge for my fw01 VM and then had to redo the WAN and LAN configs for fw01. I also had to double-check that my DNS server on my wks01 VM was correct by going into:
 - Control Panel > Network and Internet > View network status and tasks > change adapter settings > rightclick 'ethernet' > properties > double click IPv4 > change DNS server below
+
+
+
+
+wks01 
+<img width="981" height="768" alt="image" src="https://github.com/user-attachments/assets/fa716d03-c901-419b-a764-261700072764" />
