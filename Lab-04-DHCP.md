@@ -37,7 +37,8 @@ this copies the dhcp.conf file and creates a .bak file for a backup of the conf 
 - vi /etc/dhcp/dhcpd.conf
 vi is a text editor like nano
 - change the domain-name to yourname.local & add content
-<img width="458" height="271" alt="image" src="https://github.com/user-attachments/assets/c3dffbca-ee69-4abd-ad64-60409d117aa6" />
+
+<img width="454" height="244" alt="image" src="https://github.com/user-attachments/assets/93a65c2a-45f5-40a1-9618-6b1c0e3024a5" />
 
 ### Step 6: Starting DHCP Services
 - systemctl start dhcpd
@@ -73,7 +74,7 @@ vi is a text editor like nano
 
 - ISSUE FIXED: config file was configured incorrectly: 
 
-<img width="500" height="218" alt="image" src="https://github.com/user-attachments/assets/e48b5745-6601-4d4e-8991-71ce2808d14d" />
+<img width="454" height="244" alt="image" src="https://github.com/user-attachments/assets/28d42824-df47-416f-b9d1-b1b3341b7165" />
 
 
 ## Commands / Tools used
