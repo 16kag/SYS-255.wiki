@@ -48,6 +48,9 @@ vi is a text editor like nano
 <img width="881" height="44" alt="image" src="https://github.com/user-attachments/assets/07543f14-3d5c-4d6b-9b9b-d0216b0b22ff" />
 
 ### Step 7: Configuring the Firewall to allow incoming DHCP requests
+- ** THESE COMMANDS ARE VERY IMPORTANT **
+- firewall-cmd --add-service=dhcp --permanent
+- firewall-cmd --reload
 - firewall-cmd --list-all
 - this command shows the default firewall that allows dhcpv6-client and ssh
 - next step is to log out of PuTTY (exit, exit)
