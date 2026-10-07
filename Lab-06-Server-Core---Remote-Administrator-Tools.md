@@ -20,3 +20,8 @@ add user aidan.local\aidan-adm
 
 
 ## Issues
+issue 1: fs01 will not add to aidan.local domain
+
+<img width="991" height="371" alt="image" src="https://github.com/user-attachments/assets/2e011522-5dda-4baa-92c0-eecdc10c16f3" />
+
+FIX: added net01 to fs01 hardware config, needed to communicate w the WAN and the LAN
