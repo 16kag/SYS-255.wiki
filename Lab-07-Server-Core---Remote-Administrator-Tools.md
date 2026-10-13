@@ -15,8 +15,13 @@ Join Domain aidan.local
 add user aidan.local\aidan-adm
 
 
-### Step 2:
-
+### Step 2: Use RSAT to Manage FS01 via AD02
+-navigate to Add Roles and Features Wizard by going to the manage tab in the top right hand corner on the server dashboard on AD02
+-leave everything the same execpt when you get to the 'Features' tab
+-Remote Server Administration Tools > Role Administration Tools > File services Tools > File Server Resource Manager Tools > install
+-right click on All Servers > add servers > fs01 > FS01-aidan
+ 
+<img width="428" height="423" alt="image" src="https://github.com/user-attachments/assets/84acb881-f833-4912-98e8-8fab02e46342" />
 
 
 ## Issues
