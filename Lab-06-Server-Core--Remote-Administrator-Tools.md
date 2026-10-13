@@ -1,4 +1,4 @@
-### Objectives
+# Objectives
 In this lab, I will set up a Windows Server Core machine to act as my file server by using the command line to enact the changes
 Connect to the fs01 server from ad02 using RSAT and add file services
 
@@ -38,11 +38,11 @@ add user aidan.local\aidan-adm
 
 <img width="696" height="158" alt="image" src="https://github.com/user-attachments/assets/46b53b83-889b-47ca-87ba-e06ff5ac2107" />
 
-go back to ad02 adn on the left side:
+Go back to ad02 and on the left side:
 file adn storage services > rightclick > file server resource manager > to check this:
 <img width="310" height="172" alt="image" src="https://github.com/user-attachments/assets/a12421ea-470b-414b-83ee-b93ba45f509e" />
 
-### Step 4 create a new share on FS01 using server manager
+### Step 4: Create a new share on FS01 using Server Manager
 server manager > file and storage services > shares > rightclick > new share > SMB Share - Quick > Fs01-aidan > select by volume > name it 'Sales' > add  
 
 <img width="500" height="306" alt="image" src="https://github.com/user-attachments/assets/8acaf532-67ab-419d-8592-3094e34f095f" />
@@ -52,20 +52,51 @@ rightclick Share > properties > permissions > customize permissions > share > sl
 
 <img width="442" height="201" alt="image" src="https://github.com/user-attachments/assets/50cfcc79-da34-40d3-a343-15f052750ad1" />
 
-### Step 5: check permissions
-log into alices account on wks02 and run the commands:
+### Step 5: Check permissions
+Log in to Alice's account on wks02 and run the commands:
 echo "Hi from Alice" > \\fs01-aidan\sales\hifromalice.txt
 more \\fs01-aidan\sales\hifromalice.txt
 
-now log into bob on wks02 and run the command:
+Now log into bob on wks02 and run the command:
 dir \\fs01-aidan\sales
 
+### Step 6: Research and create a group policy to map the S:\ drive to the \\FS01\Sales share for all users in the Sales-Users group
+
+-First, navigate to the Group Policy Management under Tools.
+-Next, under the SYS255 folder create a GPO and link it here, call it 'Map S:\ Drive'
+-Now we must configure the GPO settings: rightclick > edit > User configuration > preferences > windows settings > drive maps
+
+<img width="598" height="406" alt="image" src="https://github.com/user-attachments/assets/a2fc1aaf-57e7-4a70-9af2-5f42e797410b" />
+
+rightclick Drive Maps > new > mapped drive > fill out neccessary information:
+
+<img width="295" height="324" alt="image" src="https://github.com/user-attachments/assets/f7fa7f3a-2153-4612-81b0-fed867bd66da" />
+
+-Now navigate to the common tab settings > select run in logged-on users security context > select item-level targeting > click targeting.. > new item > OU > direct it to the policy you want to use (SYS255)
+
+<img width="483" height="322" alt="image" src="https://github.com/user-attachments/assets/98f1db09-45f5-4682-8b8a-aa3388d32a05" />
+
+-Drive maps should look like this now: 
+
+<img width="583" height="396" alt="image" src="https://github.com/user-attachments/assets/00bab42e-3322-4d0a-8ffe-27eff060cf89" />
+
+-Now go into Group Policy Management and under Map S:\ Drive add the user Sales-Users and remove authenticated users:
+
+<img width="408" height="262" alt="image" src="https://github.com/user-attachments/assets/b546fea8-1e17-497a-924a-10ec29939ad9" />
+
+
+-Now run gpupdate /force from ad02
+
+<img width="302" height="114" alt="image" src="https://github.com/user-attachments/assets/709f4dc8-5dc2-4562-b772-a12e68d85f7d" />
+
+-Now log into Alice on WK02 because she is in the Sales-Users group to check if the drive is there
+
 ## Issues
-issue 1: fs01 will not add to aidan.local domain
+Issue 1: fs01 will not add to aidan.local domain
 
 <img width="991" height="371" alt="image" src="https://github.com/user-attachments/assets/2e011522-5dda-4baa-92c0-eecdc10c16f3" />
 
-FIX: added net01 to fs01 hardware config, needed to communicate w the WAN and the LAN
+FIX: added net01 to fs01 hardware config; needed to communicate with the WAN and the LAN
 on ad02:
 net share
 Get-NetConnectionProfile
