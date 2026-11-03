@@ -58,14 +58,18 @@ in order to reach the website goto: http://web01-aidan
 
 <img width="716" height="492" alt="image" src="https://github.com/user-attachments/assets/063fe69b-3360-4b2b-8510-ae936db42780" />
 
+
 sudo nano /etc/httpd/conf.d/welcome.conf
 Put '#' in front of all the lines in the file to turn them into comments
 create a new file
 sudo nano /var/www/html/index.html
+
 <img width="493" height="83" alt="image" src="https://github.com/user-attachments/assets/61265d4e-0d5f-4c67-9e77-89233dd3787f" />
 
 check to see if the webpage is updated
+
 *ISSUE* webpage wont connect
+
 *FIX*
 webpage content was in the wrong file
 sudo mv /etc/httpd/conf.d/welcome.conf /var/www/html/index.html
