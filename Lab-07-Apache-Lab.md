@@ -72,10 +72,15 @@ check to see if the webpage is updated
 
 *FIX*
 webpage content was in the wrong file
+
 sudo mv /etc/httpd/conf.d/welcome.conf /var/www/html/index.html
+
 sudo restorecon -v /var/www/html/index.html
+
 sudo apachectl configtest (make sure is says 'Syntax OK')
+
 sudo systemctl status httpd
+
 - check to make sure ip addr didnt get reconfiged
 ip -4 addr show ens18
 sudo nmcli device connect ens18
